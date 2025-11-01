@@ -2,7 +2,7 @@
 
 Website company profile modern untuk jasa dokumentasi foto dan video profesional, dibangun dengan Next.js 15, React 19, TypeScript, dan Tailwind CSS.
 
-## Fitur
+## Fitur 🙏
 
 - **Halaman Beranda**: Hero section, preview layanan, testimoni klien, dan portofolio
 - **Tentang Kami**: Cerita perusahaan, nilai-nilai, statistik, dan tim profesional
@@ -54,11 +54,13 @@ website-dokumentasi/
 1. **Clone atau ekstrak proyek ini**
 
 2. **Install dependencies**:
+
    ```bash
    npm install
    ```
 
 3. **Jalankan development server**:
+
    ```bash
    npm run dev
    ```
@@ -124,6 +126,7 @@ Ganti placeholder map di halaman kontak dengan embed Google Maps:
 ## Browser Support
 
 Website ini support browser modern:
+
 - Chrome (latest)
 - Firefox (latest)
 - Safari (latest)
@@ -136,6 +139,7 @@ Proyek ini bebas digunakan untuk keperluan pribadi atau komersial.
 ## Kontak & Dukungan
 
 Untuk pertanyaan atau dukungan, silakan hubungi:
+
 - Email: info@docsmedia.com
 - Website: [Tambahkan URL website Anda]
 
